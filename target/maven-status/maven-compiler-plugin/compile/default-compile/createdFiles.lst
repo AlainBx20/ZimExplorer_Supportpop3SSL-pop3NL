@@ -1,0 +1,4 @@
+com\smi\zimexplorer\entities\IMail.class
+com\smi\zimexplorer\repositories\IMailRepository.class
+com\smi\zimexplorer\services\ZimExplorerService.class
+com\smi\zimexplorer\SmiZimExplorerApplication.class
